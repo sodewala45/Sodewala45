@@ -4,7 +4,7 @@
 ![Build Status](https://img.shields.io/badge/Status-Deploying_Agents-green) 
 ![Tech](https://img.shields.io/badge/Stack-Python%20|%20CrewAI%20|%20OpenAI-blue)
 
-I architect end-to-end **Agentic Workflows** that bridge the gap between LLM reasoning and real-world business impact. My background in Chemical Engineering provides the systems-thinking required for high-concurrency multi-agent orchestration.
+I architect end-to-end **Agentic Workflows** that bridge the gap between LLM reasoning and real-world business impact. My background in Computer Science provides the systems-thinking required for high-concurrency multi-agent orchestration.
 
 - 🤖 **Expertise:** Multi-Agent Orchestration (CrewAI), OpenAI Agent SDK, & Structured Outputs (Pydantic).
 - 🏗️ **Current Focus:** Scaling autonomous systems for e-commerce arbitrage and logistics auditing.
